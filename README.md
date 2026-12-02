@@ -1,10 +1,4 @@
-# WDM-Ex-NO-8-Web-Scraping-On-e-commerce-platform-using-BeautifulSoup
-**Web Scraping On E-commerce platform using BeautifulSoup**<br>
-**DATE:**<br>
-**AIM:**<br>
-To perform Web Scraping on Amazon using (beautifulsoup) Python.<br>
-**Description:**<br>
-Web scraping is the process of extracting data from various websites and parsing it. In other words, it’s a technique to extract unstructured data and store that data either in a local file or in a database. There are many ways to collect data that involve a huge amount of hard work and consume a lot of time. Web scraping can save programmers many hours. Beautiful Soup is a Python web scraping library that allows us to parse and scrape HTML and XML pages. One can search, navigate, and modify data using a parser. It’s versatile and saves a lot of time.
+sites and parsing it. In other words, it’s a technique to extract unstructured data and store that data either in a local file or in a database. There are many ways to collect data that involve a huge amount of hard work and consume a lot of time. Web scraping can save programmers many hours. Beautiful Soup is a Python web scraping library that allows us to parse and scrape HTML and XML pages. One can search, navigate, and modify data using a parser. It’s versatile and saves a lot of time.
 **The basic steps involved in web scraping are:**<br>
 
 1) Loading the document (HTML content)
